@@ -1,0 +1,110 @@
+{
+  "ui-blip": {
+    "file": "ui-blip.wav",
+    "durationSec": 0.065
+  },
+  "ui-counter-tick": {
+    "file": "ui-counter-tick.wav",
+    "durationSec": 0.035
+  },
+  "ui-confirm": {
+    "file": "ui-confirm.wav",
+    "durationSec": 0.24
+  },
+  "ui-denied": {
+    "file": "ui-denied.wav",
+    "durationSec": 0.28
+  },
+  "clock-tick": {
+    "file": "clock-tick.wav",
+    "durationSec": 0.04
+  },
+  "map-ping": {
+    "file": "map-ping.wav",
+    "durationSec": 0.45
+  },
+  "stamp-slam": {
+    "file": "stamp-slam.wav",
+    "durationSec": 0.45
+  },
+  "whoosh-hud": {
+    "file": "whoosh-hud.wav",
+    "durationSec": 0.32
+  },
+  "radio-squelch": {
+    "file": "radio-squelch.wav",
+    "durationSec": 0.18
+  },
+  "radio-static": {
+    "file": "radio-static.wav",
+    "durationSec": 4.0
+  },
+  "nvg-poweron": {
+    "file": "nvg-poweron.wav",
+    "durationSec": 0.85
+  },
+  "siren-alert": {
+    "file": "siren-alert.wav",
+    "durationSec": 0.65
+  },
+  "heli-loop": {
+    "file": "heli-loop.wav",
+    "durationSec": 4.0
+  },
+  "heli-spin-down": {
+    "file": "heli-spin-down.wav",
+    "durationSec": 2.5
+  },
+  "rifle-burst": {
+    "file": "rifle-burst.wav",
+    "durationSec": 0.55
+  },
+  "minigun-burst": {
+    "file": "minigun-burst.wav",
+    "durationSec": 1.2
+  },
+  "rpg-launch": {
+    "file": "rpg-launch.wav",
+    "durationSec": 0.95
+  },
+  "explosion-hit": {
+    "file": "explosion-hit.wav",
+    "durationSec": 1.65
+  },
+  "rope-slide": {
+    "file": "rope-slide.wav",
+    "durationSec": 1.2
+  },
+  "dust-landing": {
+    "file": "dust-landing.wav",
+    "durationSec": 0.8
+  },
+  "tank-engine": {
+    "file": "tank-engine.wav",
+    "durationSec": 4.0
+  },
+  "tank-cannon": {
+    "file": "tank-cannon.wav",
+    "durationSec": 1.35
+  },
+  "artillery-whistle": {
+    "file": "artillery-whistle.wav",
+    "durationSec": 1.25
+  },
+  "jet-flyby": {
+    "file": "jet-flyby.wav",
+    "durationSec": 2.2
+  },
+  "prop-plane-loop": {
+    "file": "prop-plane-loop.wav",
+    "durationSec": 4.0
+  },
+  "naval-alarm": {
+    "file": "naval-alarm.wav",
+    "durationSec": 1.8
+  },
+  "music-tense": {
+    "file": "music-tense.wav",
+    "durationSec": 8.0
+  }
+}
